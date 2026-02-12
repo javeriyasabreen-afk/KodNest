@@ -1,0 +1,2 @@
+-- Initial database setup
+-- This file runs on first container start
